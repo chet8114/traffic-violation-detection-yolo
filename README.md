@@ -1,8 +1,3 @@
-Nicee — deploying your app on Streamlit is a big upgrade for your project profile 🚀
-Since now your project is **live**, your README should highlight the **Live Demo first** (this makes recruiters instantly interested).
-
-Here’s your **updated professional GitHub README.md** with your Streamlit deployment added, structure improved, and small corrections fixed 👇
-
 ---
 
 # 🚦 Traffic Violation Detection System
